@@ -1,0 +1,17 @@
+{
+  "name": "DeFiMatrix",
+  "symbol": "DMX",
+  "decimals": 24,
+  "description": "Agentic AI platform for decentralized finance",
+  "website": "https://www.defimatrix.io",
+  "logo": "https://b4npeffoemanbrtzmo6s7hiyocl6iskew5ime2pmlu2xoyy6qxza.arweave.net/DxryFK4jANDGeWO9L50YcJfkSUS3UMJp7F01d2MehfI",
+  "social": {
+    "twitter": "https://twitter.com/defimatrix",
+    "telegram": "https://t.me/defimatrix",
+    "discord": "https://discord.gg/defimatrix",
+    "github": "https://github.com/defimatrix",
+    "medium": "https://medium.com/@defimatrix"
+  },
+  "totalSupply": "500000000",
+  "contract": "dmx-token.applytorque.testnet"
+}
